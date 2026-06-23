@@ -191,4 +191,5 @@ This project focuses on orchestrating specialized AI agents through a controlled
 
 Built with LangGraph and a strong focus on workflow-driven AI systems.
 
-<img width="692" height="456" alt="image" src="https://github.com/user-attachments/assets/cddc0941-31a2-440e-afdd-c3e42cd54f3b" />
+<img width="692" height="456" alt="image" src="https://github.com/user-attachments/assets/d778d7bc-f521-4a1e-adf6-22cda1c8aef0" />
+
